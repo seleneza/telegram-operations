@@ -1,5 +1,11 @@
 # Telegram Operations
 
+## Operational purpose and my role
+
+**Keeping an automated workflow visible and controllable remotely.**
+
+I defined and iterated on the command, alert and reporting workflows with AI-assisted implementation. The purpose is to make system state, events and operator interventions visible through a familiar communication channel. This is a personal bot engineering case study demonstrating transferable workflow-design skills, not a claim of business deployment or financial performance.
+
 ![Fictional demonstration](screenshots/english-overview.png)
 
 ## Live demonstration
@@ -13,8 +19,6 @@ Runs with fictional data; no live accounts or operational systems are connected.
 This case study focuses exclusively on Telegram. The source system happens to be a trading bot; trading strategy, exchange execution, financial results and account data are outside this publication.
 
 The base is `bot_v7100.py`, the most complete Telegram candidate identified in a comparison of 76 local Python files containing Telegram functions. It adds optional TIME WATCH reporting and explicit API acceptance/failure results compared with the previously selected file. This is not a certification of the current deployed version.
-
-The portfolio owner's contribution was defining and iterating on the operational requirements and Telegram workflows with AI-assisted technical implementation.
 
 ## Visual walkthrough
 
