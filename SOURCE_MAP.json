@@ -1,0 +1,46 @@
+{
+  "source_version": "bot_v7100.py",
+  "scope": "Telegram only; selected most complete inspected candidate, not a deployment claim",
+  "functions": [
+    {
+      "name": "send_telegram",
+      "source_line": 1429,
+      "sha256": "79d45b3e67e108300c254f2618276453ff989051778c1322fb4aef6cb8b3862b"
+    },
+    {
+      "name": "telegram_listener",
+      "source_line": 8552,
+      "sha256": "3925d5bab5614f269f65464c335c8460f19a91bd6b33b3597ab1de35ba343120"
+    },
+    {
+      "name": "tg_portfolio_report",
+      "source_line": 2292,
+      "sha256": "417885817bc86a3541952ca9016c02dedd47d260b73feffb590751c61ba7106b"
+    },
+    {
+      "name": "tg_time_watch_hourly_report",
+      "source_line": 2344,
+      "sha256": "b1b6fe58be2297eca19547ff48cb8e7d382500369ca020b8aca9470577ff0b81"
+    },
+    {
+      "name": "tg_cmd_pause",
+      "source_line": 8369,
+      "sha256": "35581ead70f0f6b8c1fd1bcf737bf9b6233b08f075556971a83b6ad0147a1137"
+    },
+    {
+      "name": "tg_cmd_resume",
+      "source_line": 8389,
+      "sha256": "ccf4fa4266c33130c8bae56eab8aeddca4f000c08402e3d67f006c31cc0c29a5"
+    },
+    {
+      "name": "tg_cmd_block",
+      "source_line": 8351,
+      "sha256": "0d2da163ba1ed8b959cb48523f2918616061e075542b4e9db6a0d0585cd446ec"
+    },
+    {
+      "name": "tg_cmd_unblock",
+      "source_line": 8360,
+      "sha256": "2128b457c7956870e2446322053b0d5205c17474c06f3486fa00264c435f9907"
+    }
+  ]
+}

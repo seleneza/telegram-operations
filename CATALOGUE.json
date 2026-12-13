@@ -1,0 +1,133 @@
+{
+  "commands": [
+    "/block",
+    "/config",
+    "/help",
+    "/pause",
+    "/perf",
+    "/positions",
+    "/regime",
+    "/resume",
+    "/sell",
+    "/set",
+    "/sl",
+    "/status",
+    "/stop",
+    "/sync",
+    "/unblock",
+    "/weakness",
+    "/whitelist"
+  ],
+  "notification_call_sites": [
+    {
+      "function": "update_position_weakness",
+      "source_line": 2027,
+      "send_call_sites": 2
+    },
+    {
+      "function": "tg_portfolio_report",
+      "source_line": 2292,
+      "send_call_sites": 1
+    },
+    {
+      "function": "tg_time_watch_hourly_report",
+      "source_line": 2344,
+      "send_call_sites": 1
+    },
+    {
+      "function": "_load_position_book",
+      "source_line": 2738,
+      "send_call_sites": 1
+    },
+    {
+      "function": "check_portfolio_drawdown_protection",
+      "source_line": 2885,
+      "send_call_sites": 1
+    },
+    {
+      "function": "refresh_whitelist_if_needed",
+      "source_line": 3303,
+      "send_call_sites": 1
+    },
+    {
+      "function": "refresh_greylist_if_needed",
+      "source_line": 3368,
+      "send_call_sites": 1
+    },
+    {
+      "function": "check_greylist_temporal_sl",
+      "source_line": 3396,
+      "send_call_sites": 1
+    },
+    {
+      "function": "wl_register_loss",
+      "source_line": 3783,
+      "send_call_sites": 1
+    },
+    {
+      "function": "check_temporal_sl",
+      "source_line": 5027,
+      "send_call_sites": 1
+    },
+    {
+      "function": "check_preclose_22h",
+      "source_line": 5083,
+      "send_call_sites": 1
+    },
+    {
+      "function": "sync_manual_sells",
+      "source_line": 5117,
+      "send_call_sites": 1
+    },
+    {
+      "function": "execute_buy",
+      "source_line": 5179,
+      "send_call_sites": 1
+    },
+    {
+      "function": "execute_sell",
+      "source_line": 5575,
+      "send_call_sites": 3
+    },
+    {
+      "function": "try_immediate_hard_sl",
+      "source_line": 5956,
+      "send_call_sites": 1
+    },
+    {
+      "function": "manage_wl_position_v710",
+      "source_line": 6000,
+      "send_call_sites": 5
+    },
+    {
+      "function": "finalize_time_watch_on_exit",
+      "source_line": 6244,
+      "send_call_sites": 1
+    },
+    {
+      "function": "finalize_scalp_study",
+      "source_line": 6448,
+      "send_call_sites": 1
+    },
+    {
+      "function": "fast_loop",
+      "source_line": 6602,
+      "send_call_sites": 2
+    },
+    {
+      "function": "_scan_greylist",
+      "source_line": 7834,
+      "send_call_sites": 1
+    },
+    {
+      "function": "telegram_listener",
+      "source_line": 8552,
+      "send_call_sites": 3
+    },
+    {
+      "function": "run",
+      "source_line": 8929,
+      "send_call_sites": 2
+    }
+  ]
+}
