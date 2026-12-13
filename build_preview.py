@@ -4,6 +4,7 @@ from pathlib import Path
 from datetime import timedelta
 import telegram_source as s
 from offline_harness import setup,update
+from preview_translation import english
 
 def build():
     http=setup([[update(1,'/pause 30m'),update(2,'/resume'),update(3,'/block DEMO'),update(4,'/unblock DEMO'),update(5,'/unknown')]])
@@ -38,5 +39,8 @@ def build():
         if text=='/help':note='Original help menu; strategy appendix omitted from this Telegram-focused preview.'
         entries.append({'command':text,'reply':reply,'note':note})
     data={'entries':entries,'help':help_text,'commands':commands,'report':report,'watch':watch,'command_names':json.loads(Path('CATALOGUE.json').read_text())['commands']}
+    data=english(data)
+    data['presentation_language']='en'
+    data['translation_note']='English presentation of original French replies; original function bodies are unchanged.'
     Path('preview-data.js').write_text('window.PREVIEW='+json.dumps(data,ensure_ascii=False)+';\n')
 if __name__=='__main__':build()
