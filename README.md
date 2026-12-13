@@ -1,5 +1,13 @@
 # Telegram Operations
 
+![Fictional demonstration](screenshots/live-demo.png)
+
+## Live demonstration
+
+[Open the interactive demo](https://seleneza.github.io/telegram-operations/demo.html) · [All case studies](https://github.com/seleneza)
+
+Runs with fictional data; no live accounts or operational systems are connected.
+
 **A remote communication layer for an existing automated workflow: operator commands, scheduled reports, event alerts and explicit delivery-error reporting.**
 
 This case study focuses exclusively on Telegram. The source system happens to be a trading bot; trading strategy, exchange execution, financial results and account data are outside this publication.
@@ -60,3 +68,7 @@ Twelve tests pass, including original help-menu routing and complete preview cov
 - Alert templates were inspected, not all executed. No end-to-end Telegram or trading validation is claimed.
 
 No cost saving, uptime, delivery-rate or financial-performance claim is made. This project supersedes the broader bot-workflow presentation for this portfolio entry.
+
+## Related case study
+
+[Explore the wider bot architecture behind this Telegram layer.](https://github.com/seleneza/bot-system-architecture)
