@@ -41,6 +41,66 @@
       "name": "tg_cmd_unblock",
       "source_line": 8360,
       "sha256": "2128b457c7956870e2446322053b0d5205c17474c06f3486fa00264c435f9907"
+    },
+    {
+      "name": "tg_cmd_help",
+      "source_line": 8512,
+      "sha256": "8f5779490f410366160c5dc307b66dc75e7993b6ff8b410ede53ce5fda96dae9"
+    },
+    {
+      "name": "tg_cmd_status",
+      "source_line": 8137,
+      "sha256": "3cc146dd5e90851b7901ec5d40d3bfbed91d6e11ff0b52b2a82126d12f1e966e"
+    },
+    {
+      "name": "tg_cmd_positions",
+      "source_line": 8174,
+      "sha256": "f2d09c953b3101f35241fa3e40b5f1f1056a8c663fd65215d582a783259925b9"
+    },
+    {
+      "name": "tg_cmd_config",
+      "source_line": 8208,
+      "sha256": "420e48a2de60aca11bcd04487379bd543ed005745b8942accf5ec8851f1b44a0"
+    },
+    {
+      "name": "tg_cmd_perf",
+      "source_line": 8242,
+      "sha256": "f3034e08dcc7c67da3935cb2004c67b0ece74e868bf4e668a9c9f58c40a0459e"
+    },
+    {
+      "name": "tg_cmd_sync",
+      "source_line": 8272,
+      "sha256": "4f78ea2b8e743aa19a5b296c9d0bedf5f81a6c518313a09979641fc99d92b26e"
+    },
+    {
+      "name": "tg_cmd_sell",
+      "source_line": 8294,
+      "sha256": "6818e67db0a33b2cb31836e25f78b9e47a04714e51fa3b99dfb2ab0d689349ca"
+    },
+    {
+      "name": "tg_cmd_sl",
+      "source_line": 8331,
+      "sha256": "08f9de6d32b556db1e1ff1a7c2f094004373dd651afe7118b063f9f40e5cedd1"
+    },
+    {
+      "name": "tg_cmd_set",
+      "source_line": 8396,
+      "sha256": "8c6693ae63633de68bb9a33658a432cacb93a13786b460a9756f0b7bf14f2bd1"
+    },
+    {
+      "name": "tg_cmd_whitelist",
+      "source_line": 8418,
+      "sha256": "417df48e762925f7e73465507410216db763091e4c5797b6dc6657a8fd2c2257"
+    },
+    {
+      "name": "tg_cmd_regime",
+      "source_line": 8440,
+      "sha256": "8d29aae24ee201b021f6ba7fae639ea20d53422e52f1524231d501fb5e2d216e"
+    },
+    {
+      "name": "tg_cmd_weakness",
+      "source_line": 8485,
+      "sha256": "104637d3e5e9f96ec5b4961aa50842f84c4d2d1c7232ccf7da5c410717ef6758"
     }
   ]
 }

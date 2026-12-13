@@ -4,6 +4,25 @@ import telegram_source as s
 from offline_harness import setup,update
 
 class TelegramTests(unittest.TestCase):
+    def test_help_routes_to_original_menu(self):
+        http=setup([[update(1,"/help")]]);s.telegram_listener(None)
+        self.assertEqual(http.posts[0]["json"]["text"],s.tg_cmd_help())
+        self.assertIn("/status",http.posts[0]["json"]["text"])
+        self.assertIn("/help",http.posts[0]["json"]["text"])
+
+    def test_preview_covers_every_help_command(self):
+        import json
+        from pathlib import Path
+        from build_preview import build
+        build()
+        data=json.loads(Path('preview-data.js').read_text().removeprefix('window.PREVIEW=').strip().removesuffix(';'))
+        expected=set(json.loads(Path('CATALOGUE.json').read_text())['commands'])
+        self.assertEqual({e['command'].split()[0] for e in data['entries']},expected)
+        for e in data['entries']:
+            self.assertTrue(e['reply'])
+            self.assertNotIn('Erreur',e['reply'],e['command'])
+        self.assertIn('/sell all',[e['command'] for e in data['entries']])
+
     def test_api_acceptance_is_true(self):
         http=setup();self.assertTrue(s.send_telegram('FICTIONAL',silent=True))
         self.assertEqual(http.posts[0]['timeout'],5)
